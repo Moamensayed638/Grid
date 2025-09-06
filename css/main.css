@@ -1,0 +1,517 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    line-height: 26px;
+}
+img {
+    width: 100%;
+    display: inline-block;
+}
+
+/* ------------------ Base (Mobile First) ------------------ */
+.pairent {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+    "child1"
+    "child2"
+    "child4"
+    "child5"
+    "child6"
+    "child9"
+    "child10"
+    "child11"
+    "child12"
+    "child14";
+}
+
+/* ------------------ child1 ------------------ */
+.child1 {
+    background-color: #f7f8f9;
+    padding: 50px 0px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    grid-area: child1;
+}
+.child1 span {
+    font-family: Montserrat, sans-serif;
+    color: #9fa3a7;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+.child1 h1 {
+    font-family: "Arvo", serif;
+    font-size: 47px;
+    font-weight: 400;
+    line-height: 66px;
+    margin: 30px 0px;
+}
+.child1 a {
+    color: #27b9c2;
+    text-decoration: underline;
+}
+
+/* ------------------ child2 ------------------ */
+.child2 {
+    padding: 40px 4% 0;
+    grid-area: child2;
+}
+.child2 img {
+    width: 60%;
+    position: relative;
+    left: -4%;
+    display: block;
+    margin: 40px auto 0;
+}
+.child2 .child3 {
+    width: 90%;
+}
+.child2 .child3 span {
+    font-family: Montserrat, sans-serif;
+    color: #9fa3a7;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+.child2 .child3 h3 {
+    margin: 10px 0 20px;
+    font-family: Arvo, sans-serif;
+    font-size: 22px;
+    line-height: 32px;
+    font-weight: 400;
+}
+.child2 .child3 p {
+    color: #9fa3a7;
+    font-family: "Open Sans", sans-serif;
+}
+
+/* ------------------ child4 ------------------ */
+.child4 {
+    padding: 40px 0px;
+    background-color: #f05638;
+    color: #fffbfb;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    grid-area: child4;
+}
+.child4 img {
+    width: 319px;
+}
+.child4 h3 {
+    max-width: 230px;
+    margin: 10px 0 0;
+    font-family: Arvo, sans-serif;
+    font-size: 22px;
+    line-height: 32px;
+    font-weight: bold;
+}
+.child4 a {
+    color: #ffc80a;
+    margin-top: 20px;
+    font-family: "Open Sans", sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2.6px;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+/* ------------------ child5 ------------------ */
+.child5 {
+    background-color: #f7f8f9;
+    padding: 30px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    grid-area: child5;
+}
+.child5 img {
+    width: 60%;
+    position: relative;
+    left: -7%;
+}
+.child5 h3 {
+    margin: 10px 0 20px;
+    font-family: Arvo, sans-serif;
+    font-size: 22px;
+    line-height: 32px;
+    font-weight: 400;
+}
+.child5 a {
+    color: #27b9c2;
+    margin-top: 20px;
+    font-family: "Open Sans", sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2.6px;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+/* ------------------ child6 ------------------ */
+.child6 {
+    padding: 70px 4% 50px;
+    grid-area: child6;
+}
+.child6 .child7 {
+    width: 100%;
+    margin-bottom: 34px;
+    display: flex;
+    flex-direction: column;
+}
+.child6 .child7 span {
+    font-family: Montserrat, sans-serif;
+    color: #9fa3a7;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+.child6 .child7 h3 {
+    margin-top: 10px;
+    font-family: Arvo, sans-serif;
+    font-size: 22px;
+    line-height: 32px;
+    font-weight: 400;
+}
+.child6 .child7 img {
+    margin-top: 40px;
+    position: relative;
+    left: -115%;
+    width: 200%;
+}
+.child6 .child8 p {
+    color: #9fa3a7;
+}
+.child6 .child8 a {
+    color: #27b9c2;
+    font-family: "Open Sans", sans-serif;
+    margin-top: 20px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2.4px;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+/* ------------------ child9 ------------------ */
+.child9 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #38d5f4;
+    color: #fff;
+    grid-area: child9;
+}
+.child9 .child13 {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    border-radius: 50%;
+    background-color: #35cfed;
+    width: 240px;
+    height: 240px;
+    padding: 0 34px;
+    justify-content: center;
+    align-items: center;
+    }
+.child9 .child13 img {
+  width: 45px;
+}
+.child9 .child13 h3 {
+    margin: 10px 0 20px;
+    font-family: Arvo, sans-serif;
+    font-size: 22px;
+    line-height: 32px;
+    font-weight: 400;
+}
+
+/* ------------------ child10 ------------------ */
+.child10 {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    padding-top: 30px;
+    justify-content: space-between;
+    background-color: #93b6b7;
+    background-image: url(../image/imgi_13_5bc2f42d5a5ed97dab707e7e_UX.png);
+    background-position: 50% 100%;
+    background-size: 80%;
+    background-repeat: no-repeat;
+    color: #fff;
+    text-align: center;
+    grid-area: child10;
+}
+.child10 .bast {
+    position: absolute;
+    left: 30px;
+    top: 20px;
+    padding: 0 10px;
+    border-radius: 5px;
+    background-color: #fa684f;
+    font-family: "Open Sans", sans-serif;
+    font-size: 8px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+.child10 h3 {
+    max-width: 280px;
+    margin: auto;
+    padding: 31px 0;
+    font-family: Arvo, sans-serif;
+    font-size: 22px;
+    line-height: 32px;
+    font-weight: bold;
+}
+.child10 img {
+    position: relative;
+    left: -7%;
+    width: 90%;
+}
+
+/* ------------------ child11 ------------------ */
+.child11 {
+    overflow: hidden;
+    padding: 30px 5% 70px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #8f76bc;
+    color: #fff;
+    text-align: center;
+    grid-area: child11;
+}
+.child11 .circle {
+    background-color: #8166b0;
+    width: 373px;
+    height: 373px;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.child11 .circle h4 {
+    padding: 2px 13px 1px 30px;
+    border-radius: 60px;
+    background-color: hsla(0, 0%, 100%, 0.08);
+    background-image: url(../image/imgi_12_5bc2f42d5a5ed9663e707e7d_Shape.png);
+    background-position: 11px 50%;
+    background-size: 12px;
+    background-repeat: no-repeat;
+    font-family: "Open Sans", sans-serif;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2.4px;
+}
+.child11 .circle img {
+    position: relative;
+    left: -8px;
+    margin-top: 20px;
+    width: 239px;
+}
+.child11 .circle span {
+    font-family: Montserrat, sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+.child11 h2 {
+    margin: 20px 0 10px;
+    font-family: Arvo, sans-serif;
+    font-size: 32px;
+    font-weight: bold;
+}
+.child11 p {
+    width: 80%;
+    max-width: 290px;
+    margin: 0;
+}
+.child11 a {
+    margin-top: 30px;
+    padding: 14px 28px;
+    border-radius: 50px;
+    background-color: #ffc80a;
+    color: #000;
+    font-family: "Open Sans", sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2.4px;
+    text-transform: uppercase;
+    text-decoration: none;
+}
+
+/* ------------------ child12 ------------------ */
+.child12 {
+    background-color: #f7f8f9;
+    padding: 30px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    grid-area: child12;
+}
+.child12 span {
+    background-color: #7bc424;
+    color: #fff;
+    padding: 0 10px;
+    border-radius: 5px;
+    font-family: "Open Sans", sans-serif;
+    font-size: 8px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+.child12 h3 {
+    width: 70%;
+    text-align: center;
+    margin: 10px 0 20px;
+    font-family: Arvo, sans-serif;
+    font-size: 22px;
+    line-height: 32px;
+    font-weight: 400;
+}
+
+/* ------------------ child14 ------------------ */
+.child14 {
+    background-color: #2c2c2c;
+    color: #fff;
+    padding: 0 5% 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    grid-area: child14;
+}
+.child14 img {
+    width: 50%;
+    margin-bottom: -7%;
+    position: relative;
+    left: -15%;
+}
+.child14 h3 {
+    margin: 10px 0 20px;
+    text-align: center;
+    font-family: Arvo, sans-serif;
+    font-size: 22px;
+    line-height: 32px;
+    font-weight: 400;
+}
+
+/* ------------------ Tablet (≥768px) ------------------ */
+@media (min-width: 768px) {
+    
+.pairent {
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas:
+        "child1 child1"
+        "child2 child2"
+        "child4 child5"
+        "child6 child6"
+        "child9 child11"
+        "child10 child11"
+        "child12 child12"
+        "child14 child14";
+    }
+    .child1
+    {
+        padding: 0px 0px;
+    }
+.child2 {
+    padding: 0px 4% 0;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.child5 img
+{
+    width: 60%;
+}
+.child6 {
+    display: flex;
+    justify-content: space-around;
+    padding-top: 68px;
+    padding-bottom: 0;
+}
+.child6 .child7 {
+    display: flex;
+    justify-content: space-between;
+    width: 50%;
+    max-width: 180px;
+    margin-bottom: 0;
+}
+
+.child6 .child7 img {
+    position: relative;
+    left: -160%;
+    width: 250%;
+    max-width: none;
+    margin-top: 20px;
+}
+.child6 .child7 h3 {
+    margin-bottom: 6px;
+}
+.child6 .child8 {
+    width: 40%;
+}
+.child6 .child8 p {
+    margin: 0;
+}
+.child11 {
+    grid-row: span 2;
+}
+.child14 {
+    flex-direction: row;
+    justify-content: space-around;
+    gap: 15px;
+}
+.child14 h3 {
+    width: 34%;
+    text-align: left;
+}
+}
+
+/* ------------------ Desktop (≥1024px) ------------------ */
+@media (min-width:992px) {
+.pairent {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(200px, 1fr)); 
+    grid-auto-rows: minmax(200px, auto);
+    grid-template-areas:
+    "child2 child2 child1 child1"
+    "child4 child6 child6 child11"
+    "child5 child10 child10 child11"
+    "child9 child12 child14 child14";
+}
+.child2 img {
+    max-width: 40%; /* تصغير الصورة */
+  }
+
+  .child12
+  {
+    padding: 0px;
+    justify-content: center;
+  }
+.child14 {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.child14 img {
+    max-width: 70%;
+    height: auto;
+}
+
+.child14 h3 {
+    margin-top: 50px;
+}
+}
+
